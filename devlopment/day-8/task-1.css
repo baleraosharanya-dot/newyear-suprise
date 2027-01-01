@@ -1,0 +1,33 @@
+.container{
+    display: flex;
+    align-items: last baseline;
+    gap: 30px;
+
+    margin: 50px ;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: left;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: larger;
+    font-style: italic;
+}
+.button{
+    background-color: blueviolet;
+    color: beige;
+    height: 50px; 
+    width:230px ;
+    text-align: center;
+    padding: 8px;
+    border-radius:20px;
+    font-weight: bolder;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin: auto;
+}
+#photo{
+    width: 80vh;
+    display: none;
+}

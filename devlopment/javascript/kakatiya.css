@@ -1,0 +1,30 @@
+body {
+    text-align: center;
+    background-color: lightblue;
+    font-family: Arial;
+}
+
+h1 {
+    font-size: 40px;
+    margin-top: 40px;
+}
+
+#count {
+    font-size: 50px;
+    color: black;
+}
+
+button {
+    background-color: pink;
+    color: black;
+    padding: 20px 35px;
+    margin: 10px;
+    font-size: 25px;
+    border: 2px solid black;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: lightgreen;
+}

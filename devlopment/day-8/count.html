@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Counter Application</title>
+</head>
+
+<body style="text-align:center; background-color:lightblue;">
+
+    <h1>Counter Application</h1>
+
+    <h1 id="count">0</h1>
+
+    <button onclick="count--; document.getElementById('count').innerHTML=count;">-1</button>
+
+    <button onclick="count++; document.getElementById('count').innerHTML=count;">+1</button>
+
+    <br><br>
+
+    <button onclick="count=0; document.getElementById('count').innerHTML=count;">Reset</button>
+
+    <script>
+        let count = 0;
+    </script>
+
+</body>
+</html>

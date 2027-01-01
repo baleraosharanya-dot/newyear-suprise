@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Website</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #d9f0fa;
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+
+        header {
+            background-color: #b9e4f5;
+            padding: 25px;
+        }
+
+        header h1 {
+            color: navy;
+            margin: 0;
+        }
+
+        nav {
+            background-color: black;
+            padding: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 20px;
+            font-size: 17px;
+        }
+
+        nav a:hover {
+            color: rgb(15, 75, 99);
+        }
+
+        .about {
+            padding: 40px 20px;
+        }
+
+        .about h2 {
+            color: #081a3a;
+        }
+
+        .about p {
+            color: #555;
+            font-size: 17px;
+        }
+
+        .btn {
+            background-color: blue;
+            color: rgb(164, 159, 159);
+            padding: 12px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 15px;
+        }
+
+        .btn:hover {
+            background-color: navy;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Welcome to My Website</h1>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section class="about" id="about">
+
+        <h2>About Me</h2>
+
+        <p>
+            Hello! I am a student learning web development.
+        </p>
+
+        <button class="btn"
+        onclick="alert('Welcome to my website!')">
+            Know More
+        </button>
+
+    </section>
+
+</body>
+</html>
